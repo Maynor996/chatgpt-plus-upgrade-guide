@@ -150,7 +150,7 @@
 
 ### 第三步：充值升级
 
-1. 访问充值系统：https://chongzhi.chatgpt-plus.top/
+1. 访问充值系统：https://super-queen-c748.chatgpt-plus.workers.dev/
 2. 输入CDK卡密，点击"验证CDK"
 3. 粘贴Session密钥
 4. 点击"确认充值"
@@ -348,7 +348,7 @@ GPT-4的能力比GPT-3.5强太多了，用过就回不去了。
 
 ## 快速入口
 
-**充值系统：** https://chongzhi.chatgpt-plus.top/
+**充值系统：** https://super-queen-c748.chatgpt-plus.workers.dev/
 
 **购买卡密：** https://maynorai.tqfk.xyz/item/10
 
